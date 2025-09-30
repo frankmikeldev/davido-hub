@@ -1,0 +1,91 @@
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}
+:root{
+  --brand-yellow: #ffd400;
+  --brand-yellow-600: #ffcc00;
+  --brand-black: #000000;
+}
+
+/* Dark background overall (optional but on-brand) */
+body { background: var(--brand-black); }
+
+/* Transparent navbar + yellow links */
+.navbar-transparent { background: transparent; }
+.navbar .nav-link,
+.navbar .navbar-brand { color: var(--brand-yellow) !important; }
+.navbar .nav-link:hover,
+.navbar .navbar-brand:hover { color: var(--brand-yellow-600) !important; }
+
+/* Make the hamburger icon yellow and visible on dark bg */
+.navbar-toggler { border-color: rgba(255,212,0,0.5); }
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,212,0,0.95)' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.4); /* dark overlay */
+  border-radius: 12px;
+  padding: 20px 30px;
+}
+
+
+
+
+/* globals.css */
+.btn-global {
+  background-color: #b8860b; /* Dark yellow */
+  color: black;
+  border: none;
+  font-weight: bold;
+  font-size: 0.875rem; /* Similar to Bootstrap btn-sm */
+  padding: 0.5rem 1rem;
+  border-radius: 4px; /* Smooth corners */
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-decoration: none; /* remove underline from <a> */
+}
+
+.btn-global:hover {
+  background-color: #8b6508; /* Darker yellow */
+  color: #fff; /* White text on hover */
+}
+
